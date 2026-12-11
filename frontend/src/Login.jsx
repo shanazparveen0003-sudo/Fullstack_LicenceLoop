@@ -33,6 +33,7 @@ function Login({ onLogin }) {
             <div className="login-left">
                 <h1>License<span>Loop</span></h1>
 
+
                 <div className="login-message">
                     <h2>Manage Your Software Licenses Smarter.</h2>
                     <p>
